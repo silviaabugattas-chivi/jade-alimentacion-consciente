@@ -245,7 +245,7 @@ button {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(246, 241, 233, 0.98) 0%, rgba(246, 241, 233, 0.84) 37%, rgba(246, 241, 233, 0.08) 68%),
-    url("assets/images/hero-jade.jpg") center / cover no-repeat;
+    url("hero-jade.jpg") center / cover no-repeat;
   transform: scale(1.015);
   animation: hero-breathe 14s ease-in-out infinite alternate;
 }
@@ -1083,7 +1083,7 @@ dialog::backdrop {
   .hero-backdrop {
     background:
       linear-gradient(180deg, rgba(246, 241, 233, 0.96) 0%, rgba(246, 241, 233, 0.78) 49%, rgba(246, 241, 233, 0.04) 72%),
-      url("assets/images/hero-jade.jpg") 66% center / cover no-repeat;
+      url("hero-jade.jpg") 66% center / cover no-repeat;
   }
 
   .hero-content {
